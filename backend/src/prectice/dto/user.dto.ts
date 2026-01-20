@@ -7,7 +7,7 @@ import {
   IsObject,
 } from 'class-validator';
 import { Type } from 'class-transformer';
-import { AddressDto } from '../address/address.dto';
+import { AddressDto } from './address.dto';
 
 class PhoneDto {
   @IsString()
